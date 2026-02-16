@@ -1,0 +1,9 @@
+{
+    "api_endpoint": "",
+    "systems": [
+        "Epic",
+        "PACS",
+        "M365",
+        "Hardware"
+    ]
+}
